@@ -1,168 +1,146 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  
 <meta charset="UTF-8">
-<meta name="viewport"
-content="width=device-width,
-initial-scale=1.0">
-
-<title>Teddyu Ji Birthday Surprise </title>
-
-<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teju Birthday Surprise</title>
 
 <style>
-
-*{
-margin:0;
-padding: 0;
-box-sizing: border-box;
-font-family:'Quicksand',Sans-Serif;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
 }
 
 body {
-background-image:url("background.png");
-background-repeat:repeat;
-background-size:280px;
-background-attachment:fixed;
-color:#4a3425;
-overflow-x:hidden;
-text-align:center;
-font-family:'Poppins',sans-serif;
+  background-image: url("background.png");
+  background-repeat: repeat;
+  background-size: 280px;
+  background-attachment: fixed;
+  color: #4a3425;
+  overflow-x: hidden;
+  text-align: center;
 }
 
-.page{
-display: none;
-min-height:100vh;
-padding:30px;
-justify-content:center;
-align-items:center;
-flex-direction:column;
-position:relative;
-z-index:1;
+.page {
+  display: none;
+  min-height: 100vh;
+  padding: 30px;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+  z-index: 1;
 }
 
-.active{
-display:flex;
+.active {
+  display: flex;
 }
 
-.card{
-background:rgba(255,255,255,0.35);
-padding:25px;
-border-radius:35px;
-max-width:800px;
-width:90%;
-backdrop-filter:blur(5px);
-position:relative;
-z-index:2;
+.card {
+  background: rgba(255,255,255,0.35);
+  padding: 25px;
+  border-radius: 25px;
+  max-width: 700px;
+  width: 90%;
+  backdrop-filter: blur(5px);
+  position: relative;
+  z-index: 2;
 }
 
-button{
-background:#8b6849;
-color:white;
-border:none;
-padding:13px 28px;
-font-size:17px;
-border-radius:50px;
-cursor:pointer;
-margin-top:20px;
+button {
+  background: #8b6849;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 18px;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-top: 20px;
 }
 
-button:hover{
-transform:scale(1.05);
+button:hover {
+  transform: scale(1.05);
 }
 
-input{
-padding:12px;
-border:none;
-border-radius:20px;
-font-size:18px;
-text-align:center;
-width:200px;
+input {
+  padding: 12px;
+  border: none;
+  border-radius: 20px;
+  font-size: 18px;
+  text-align: center;
+  width: 200px;
 }
 
-.album{
-max-width:700px;
-width:95%;
+.album {
+  max-width: 700px;
+  width: 95%;
 }
 
-.album img{
-width:250px;
-max-width:90%;
-border-radius:20px;
-margin:10px;
-box-shadow:0 5px 15px rgba(0,0,0,0.2);
+.album img {
+  width: 250px;
+  max-width: 90%;
+  border-radius: 20px;
+  margin: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
 }
 
-.sticker{
-font-size:28px;
-margin:10px;
+.sticker {
+  font-size: 28px;
+  margin: 10px;
 }
 
-.polaroid{
-background:rgba(255,255,255,0.55);
-padding:15px;
-border-radius:20px;
-width:90%;
-max-width:300px;
-margin:20px auto;
-box-shadow:0 4px 12px rgba(0,0,0,0.15);
+.polaroid {
+  background: rgba(255,255,255,0.55);
+  padding: 15px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 300px;
+  margin: 20px auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
 }
 
-.polaroid img{
-width:100%;
-height:220px;
-object-fit:cover;
-border-radius:15px;
-display:block;
+.polaroid img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 15px;
+  display: block;
 }
 
-.caption{
-margin-top:10px;
-font-size:20px;
-font-weight:bold;
-color:#6b4d38;
+.caption {
+  margin-top: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #6b4d38;
 }
 
-h1{
-font-size:36px;
-font-weight:600;
-margin-bottom:15px;
+h1, h2 {
+  margin-bottom: 15px;
 }
 
-h2{
-font-size:30px;
-font-weight:600;
-margin-bottom:15px;
+p {
+  line-height: 1.8;
+  margin: 10px 0;
 }
 
-h3{
-font-size:24px;
-font-weight:600;
-margin-bottom:15px;
-}
-
-p{
-font-size:18px;
-line-height:2;
-margin:15px 0;
-}
-
-#teddy{
-position:fixed;
-bottom:20px;
-right:20px;
-width:60px;
-height:60px;
-background:white;
-border-radius:50%;
-display:flex;
-justify-content:center;
-align-items:center;
-font-size:35px;
-cursor:pointer;
-box-shadow:0 5px 15px rgba(0,0,0,0.3);
-z-index:9999;
+#teddy {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 35px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  z-index: 9999;
 }
 </style>
 </head>
@@ -171,435 +149,216 @@ z-index:9999;
 
 <!-- MUSIC -->
 <audio id="bgMusic" loop>
-<source src="Navjot_Ahuja_Instrumental_Music_Karaoke_Lyrics_Aarti.m4a" type="audio/mp4">
-</audio>
-
-<audio id="teddyVoice">
-<source src="teddy.wav" type="audio/mpeg">
+  <source src="Navjot_Ahuja_Instrumental_Music_Karaoke_Lyrics_Aarti.m4a" type="audio/mp4">
 </audio>
 
 <!-- PAGE 1 -->
 <div class="page active" id="page1">
-<div class="card">
-<h1>💖 Teddyu Ji 💖</h1>
-<p>A Special Surprise Is Waiting For You...</p>
-<br>
-<input type="password" id="pass" placeholder="Passcode">
-<br><br>
-<button onclick="startMusic();unlock();">Unlock ❤️</button>
-</div>
+  <div class="card">
+    <h1>💖 Teju 💖</h1>
+    <p>A Special Surprise Is Waiting For You...</p>
+    <br>
+    <input type="password" id="pass" placeholder="Passcode">
+    <br><br>
+    <button onclick="unlock()">Unlock ❤️</button>
+  </div>
 </div>
 
 <!-- PAGE 2 -->
 <div class="page" id="page2">
-<div class="card">
-<h2>🌹 Hey Teddyu Ji...</h2>
-
-<p>
-Today is not an ordinary day.
-</p>
-
-<p>
-It's your 18th Birthday ✨
-</p>
-
-<button onclick="nextPage('page3')">
-Continue ❤️
-</button>
-</div>
-</div>
-
-<!-- PAGE 3 -->
-<div class="page" id="page3">
-<div class="card">
-
-<h2>😊 Question</h2>
-
-<p>
-Do you know someone is thinking about you today?
-</p>
-
-<button onclick="nextPage('page4')">
-Yes ❤️
-</button>
-
-</div>
-</div>
-
-<!-- PAGE 4 -->
-<div class="page" id="page4">
-<div class="card">
-
-<h2>❤️ One More Question</h2>
-
-<p>
-Do you miss me?
-</p>
-
-<button onclick="nextPage('page5')">
-Yes ❤️
-</button>
-
-</div>
-</div>
-
-<!-- PAGE 5 -->
-<div class="page" id="page5">
-<div class="card">
-
-<h2>💖 I Miss You Too ❤️</h2>
-
-<p>
-Thank you for staying in my memories.
-</p>
-
-<p>
-Every moment shared is special 🌹
-</p>
-
-<button onclick="nextPage('album')">
-Memories 📖
-</button>
-
-</div>
+  <div class="card">
+    <h2>🌹 Hey Teju...</h2>
+    <p>Today is not an ordinary day.</p>
+    <p>It's your 18th Birthday ✨</p>
+    <button onclick="nextPage('album')">Continue ❤️</button>
+  </div>
 </div>
 
 <!-- MEMORY ALBUM -->
 <div class="page" id="album">
+  <div class="card album">
+    <h2>🐼Few favorite pictures 🤗</h2>
 
-<div class="card album">
+    <div class="polaroid">
+      <div class="sticker">🌸</div>
+      <img src="Photo1.jpg" alt="Memory 1">
+      <div class="caption">looking cute ❤️</div>
+    </div>
 
-<h2>🐼Few favorite pictures 🤗</h2>
+    <div class="polaroid">
+      <div class="sticker">🤗</div>
+      <img src="Photo2.jpg" alt="Memory 2">
+      <div class="caption">cutepai✨</div>
+    </div>
 
-<div class="polaroid">
-<div class="sticker"> 🌸</div>
-<img src="Photo1.jpg">
-<div class="caption">looking cute ❤️</div>
-</div>
+    <div class="polaroid">
+      <div class="sticker">💛</div>
+      <img src="Photo3.jpg" alt="Memory 3">
+      <div class="caption">Cute Smile 😊</div>
+    </div>
+  </div>
 
-<div class="polaroid">
-<div class="sticker"> 🤗</div>
-<img src="Photo2.jpg">
-<div class="caption"> cutepai✨</div>
-</div>
-
-<div class="polaroid">
-<div class="sticker">💛</div>
-<img src="Photo3.jpg">
-<div class="caption">Cute Smile 😊</div>
-</div>
-
-</div>
-
-<br>
-
-<button onclick="nextPage('birthday')">
-A Special Note 🌸
-</button>
-
-</div>
+  <br>
+  <button onclick="nextPage('birthday')">
+    Birthday Message 🎂
+  </button>
 </div>
 
 <!-- BIRTHDAY PAGE -->
 <div class="page" id="birthday">
+  <div class="card">
+    <h1>🎂 Happy 18th Birthday Teju 🎂</h1>
 
-<div class="card">
+    <p>30 October 2008 → 30 October 2026</p>
+    <p>Today marks a very special milestone in your life.</p>
+    <p>Eighteen years of memories, smiles, lessons and dreams have brought you to this beautiful moment.</p>
+    <p>As you step into adulthood, I hope you always find reasons to smile, courage to follow your dreams and people who truly care about you.</p>
+    <p>May every new day bring happiness, success, peace and unforgettable memories.</p>
+    <p>No matter where life takes you, never forget how special and valuable you are.</p>
+    <p>Keep shining, keep growing and keep being the wonderful person that you are. ✨💖</p>
+    <p>Happy 18th Birthday Teju 🌹❤️</p>
 
-<h1>🎂 Happy 18th Birthday Teddyu Ji 🎂</h1>
-
-<p>
-30 October 2008 → 30 October 2026
-</p>
-
-<p>
-Today marks a very special milestone in your life.
-</p>
-
-<p>
-Eighteen years of memories, smiles, lessons and dreams have brought you to this beautiful moment.
-</p>
-
-<p>
-As you step into adulthood, I hope you always find reasons to smile, courage to follow your dreams and people who truly care about you.
-</p>
-
-<p>
-May every new day bring happiness, success, peace and unforgettable memories.
-</p>
-
-<p>
-No matter where life takes you, never forget how special and valuable you are.
-</p>
-
-<p>
-Keep shining, keep growing and keep being the wonderful person that you are. ✨💖
-</p>
-
-<p>
-Happy 18th Birthday Teddyu Ji 🌹❤️
-</p>
-
-<button onclick="nextPage('gift')">
-Unwrap Surprise ✨
-</button>
-
-</div>
-
+    <button onclick="nextPage('gift')">Open Gift 🎁</button>
+  </div>
 </div>
 
 <!-- GIFT PAGE -->
-
 <div class="page" id="gift">
+  <div class="card">
+    <h1>🎁 A Small Gift For You 🎁</h1>
 
-<div class="card">
+    <p>This isn't a big gift, but it's something from the heart. ❤️</p>
+    <p>I wish you:</p>
 
-<h1>A Little Something For You 🌷</h1>
+    <p>
+      🌸 Endless Happiness<br>
+      ✨ Success In Everything You Do<br>
+      ❤️ Good Health<br>
+      😊 Lots Of Smiles<br>
+      🌹 Beautiful Memories
+    </p>
 
-<p>
-This isn't a big gift,
-but it's something from the heart. ❤️
-</p>
+    <p>And most importantly...</p>
+    <p>🎂 Have An Amazing 18th Birthday! 🎂</p>
 
-<p>
-I wish you:
-</p>
-
-<p>
-🌸 Endless Happiness
-<br>
-✨ Success In Everything You Do
-<br>
-❤️ Good Health
-<br>
-😊 Lots Of Smiles
-<br>
-🌹 Beautiful Memories
-</p>
-
-<p>
-And most importantly...
-</p>
-
-<p>
-🎂 Have An Amazing 18th Birthday! 🎂
-</p>
-
-<button onclick="nextPage('specialgift')">
-A Small Token Of Appreciation 🌸
-</button>
-
+    <button onclick="nextPage('specialgift')">
+      Open Special Gift 🎁
+    </button>
+  </div>
 </div>
 
-</div>
-
-<!-- special GIFT PAGE -->
-
+<!-- SPECIAL GIFT PAGE -->
 <div class="page" id="specialgift">
+  <div class="card">
+    <h1>🎁 Special Coupon Gift 🎁</h1>
+    <p>This coupon is made especially for you ❤️</p>
 
-<div class="card">
+    <hr>
 
-<h1>🎁 Special Coupon Gift 🎁</h1>
+    <h2>🎟 Friendship Coupon</h2>
+    <p>Valid: Forever ♾️</p>
+    <p>Redeem For:</p>
 
-<p>
-This coupon is made especially for you ❤️
-</p>
+    <p>
+      ☕ One Treat<br><br>
+      🍫 One Chocolate<br><br>
+      📸 One Photo Together<br><br>
+      😂 Unlimited Laughs<br><br>
+      🤗 One Free Hug (Coupon Only 😆)<br><br>
+      💖 Lifetime Friendship
+    </p>
 
-<hr>
+    <hr>
 
-<h2>🎟 Friendship Coupon</h2>
+    <p>This coupon can never expire 🌹✨</p>
 
-<p>
-Valid: Forever ♾️
-</p>
-
-<p>
-Redeem For:
-</p>
-
-<p>
-☕ One Treat
-<br><br>
-🍫 One Chocolate
-<br><br>
-📸 One Photo Together
-<br><br>
-😂 Unlimited Laughs
-<br><br>
-🤗 One Free Hug (Coupon Only 😆)
-<br><br>
-💖 Lifetime Friendship
-</p>
-
-<hr>
-
-<p>
-This coupon can never expire 🌹✨
-</p>
-
-<button onclick="nextPage('onelastthing')">
-  One Last Thing...💛
-</button>
-
-</div>
-
+    <button onclick="nextPage('onelastthing')">
+      One Last Thing...💛
+    </button>
+  </div>
 </div>
 
 <!-- ONE LAST THING PAGE -->
-
 <div class="page" id="onelastthing">
+  <div class="card">
+    <h2>✨ One Last Thing... ✨</h2>
 
-<div class="card">
+    <p>Years from now, you may forget this website.</p>
+    <p>You may forget these photos.</p>
+    <p>You may even forget this birthday surprise.</p>
+    <p>But I hope you never forget that someone cared enough to make all of this just to see you smile. ❤️</p>
+    <p>Because your smile has always been worth it. 🌸</p>
+    <p>💛 Out of all the people I have met, you became one of the memories I never want to lose. 💛</p>
 
-<h2>✨ OA Thought To Keep ✨.</h2>
-
-<p>
-Years from now,
-you may forget this website.
-</p>
-
-<p>
-You may forget these photos.
-</p>
-
-<p>
-You may even forget this birthday surprise.
-</p>
-
-<p>
-But I hope you never forget that someone cared enough to make all of this just to see you smile. ❤️
-</p>
-
-<p>
-Because your smile has always been worth it. 🌸
-</p>
-
-<p>
-💛 Out of all the people I have met,
-you became one of the memories I never want to lose. 💛
-</p>
-
-<button onclick="nextPage('final')">
-A Few Final Words 🌙
-</button>
-
-</div>
-
+    <button onclick="nextPage('final')">
+      Final Message 💌
+    </button>
+  </div>
 </div>
 
 <!-- FINAL PAGE -->
 <div class="page" id="final">
+  <div class="card">
+    <h2>💖 Dear Teju 💖</h2>
 
-<div class="card">
+    <p>Thank you for all the memories, laughs and moments we've shared.</p>
+    <p>Every conversation, every smile and every memory has its own special place.</p>
+    <p>You are an amazing friend and I hope this small surprise makes your birthday a little more special.</p>
+    <p>As you begin this new chapter of life, I wish you happiness, success, good health and countless beautiful memories.</p>
+    <p>May your dreams come true and may every year bring you closer to everything you wish for.</p>
+    <p>Never stop smiling, never stop believing in yourself and never stop being the wonderful person you are.</p>
+    <p>🎂✨ Happy 18th Birthday Teju ✨🎂</p>
+    <p>With Best Wishes,</p>
+    <p>And one more thing..🤗</p>
+    <p>💛You are one of my favorite people, and I'm really grateful to know you.💛</p>
 
-<h2>💖 Dear Teddyu Ji 💖</h2>
-
-<p>
-Thank you for all the memories, laughs and moments we've shared.
-</p>
-
-<p>
-Every conversation, every smile and every memory has its own special place.
-</p>
-
-<p>
-You are an amazing friend and I hope this small surprise makes your birthday a little more special.
-</p>
-
-<p>
-As you begin this new chapter of life, I wish you happiness, success, good health and countless beautiful memories.
-</p>
-
-<p>
-May your dreams come true and may every year bring you closer to everything you wish for.
-</p>
-
-<p>
-Never stop smiling, never stop believing in yourself and never stop being the wonderful person you are.
-</p>
-
-<p>
-🎂✨ Happy 18th Birthday Teddyu Ji ✨🎂
-</p>
-
-<p>
-With Best Wishes,
-</p>
- 
- <p>
- And one more thing..🤗
- </p>
- 
- <p>
-💛You are one of my favorite people, and I'm really grateful to know you.💛
-</p>
-
-<h3>
-With Warm Wishes,
-Krishna 🌸
-</h3>
-
-</div>
-
+    <h3>— Krishna ❤️</h3>
+  </div>
 </div>
 
 <script>
-  
-function startMusic(){
-document.getElementById("bgMusic").play().catch(err=>{
-console.log(err);
-});
+function startMusic() {
+  document.getElementById("bgMusic").play().catch(err => {
+    console.log(err);
+  });
 }
 
-function nextPage(id){
+function nextPage(id) {
+  document.querySelectorAll(".page").forEach(page => {
+    page.classList.remove("active");
+  });
 
-document.querySelectorAll('.page').forEach(page=>{
-page.classList.remove('active');
-});
-
-document.getElementById(id).classList.add('active');
-
-window.scrollTo(0,0);
+  document.getElementById(id).classList.add("active");
+  window.scrollTo(0, 0);
 }
 
-function unlock(){
+function unlock() {
+  const code = document.getElementById("pass").value;
 
-let code=document.getElementById("pass").value;
-
-if(code==="3010"){
-nextPage("page2");
-}
-else{
-alert("Wrong Passcode ❤️");
-}
-
-}  // <-- unlock ends here
-
-function teddySpeak(){
-
-let music = document.getElementById("bgMusic");
-
-let teddyAudio = document.getElementById("teddyVoice");
-
-music.pause();
-
-teddyAudio.currentTime = 0;
-
-teddyAudio.play();
-
-teddyAudio.onended = function(){
-
-music.play();
-
-};
-
+  if (code === "3010") {
+    startMusic();
+    nextPage("page2");
+  } else {
+    alert("Wrong Passcode ❤️");
+  }
 }
 
+function teddySpeak() {
+  const message =
+    "Happy Birthday Teju! I hope you enjoy this surprise. Krishna made this website especially for you. You are one of his favorite people. Have a wonderful eighteenth birthday!";
 
+  const speech = new SpeechSynthesisUtterance(message);
+  speech.lang = "en-US";
+  speech.rate = 0.9;
+  speech.pitch = 1;
 
+  window.speechSynthesis.cancel();
+  window.speechSynthesis.speak(speech);
+}
 </script>
 
-<div id="teddy" onclick="teddySpeak()">
-🧸</div>
+<div id="teddy" onclick="teddySpeak()">🧸</div>
 
 </body>
 </html>
+
